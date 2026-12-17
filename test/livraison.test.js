@@ -22,3 +22,7 @@ describe('livraison express', () => {
     expect(calculerFrais(80, true)).toBe(9.9)
   })
 })
+
+it('refuse un montant non numérique', () => {
+  expect(() => calculerFrais('50')).toThrow('Montant du panier invalide')
+})
